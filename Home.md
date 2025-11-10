@@ -6,7 +6,7 @@ weixin-popular
 
 ==============
 
-weixin-popular 已支持的微信平台
+weixin-popular-sdk 已支持的微信平台
 
 * 公众平台（订阅号、服务号、小程序）
 * 开放平台（网页应用、移动应用、公众号第三方平台开发）
@@ -17,8 +17,8 @@ weixin-popular 已支持的微信平台
 ```xml
 <dependency>
   <groupId>io.github.boycai</groupId>
-  <artifactId>weixin-popular</artifactId>
-  <version>2.8.19</version>
+  <artifactId>weixin-popular-sdk</artifactId>
+  <version>3.0.0</version>
 </dependency>
 ```
 * [升级注意事项](https://github.com/boycai/weixin-popular-sdk/wiki/jar_update)
