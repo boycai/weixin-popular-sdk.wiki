@@ -18,7 +18,7 @@ weixin-popular-sdk 已支持的微信平台
 <dependency>
   <groupId>io.github.boycai</groupId>
   <artifactId>weixin-popular-sdk</artifactId>
-  <version>3.0.0</version>
+  <version>3.1.0</version>
 </dependency>
 ```
 * [升级注意事项](https://github.com/boycai/weixin-popular-sdk/wiki/jar_update)

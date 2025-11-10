@@ -4,11 +4,13 @@
 //调用一次即可
 package io.github.boycai.weixin.popular.example;
 
+import io.github.boycai.weixin.popular.support.WeixinManager;
+import io.github.boycai.weixin.popular.support.config.WxAppConfig;
+import io.github.boycai.weixin.popular.support.config.WxMaConfig;
+import io.github.boycai.weixin.popular.support.config.WxPayConfig;
+
 import javax.servlet.ServletContextEvent;
 import javax.servlet.ServletContextListener;
-
-import io.github.boycai.weixin.popular.support.WeixinManager;
-import io.github.boycai.weixin.popular.support.constant.WxAppType;
 
 public class WeixinManagerListener implements ServletContextListener {
 
@@ -16,6 +18,31 @@ public class WeixinManagerListener implements ServletContextListener {
     public void contextInitialized(ServletContextEvent sce) {
         //WEB容器 初始化时调用
 
+        // SDK初始化 - 使用内存作为缓存
+        WeixinManager.initUseMemoryCacheStore();
+        // SDK初始化 - 自定义缓存实现
+        // WeixinManager.init(new MyWxCacheProvider());
+        // WeixinManager.init(new WxCacheProvider() {
+        //     @Override
+        //     public String get(String key) {
+        //         return (String) redisTemplate.opsForValue().get(key);
+        //     }
+        //     ...
+        // });
+
+        // 加载微信配置文件
+        // 方式一：使用配置文件 [classpath:weixin-config.yml or classpath:config/weixin-config.yml]
+        loadWeixinConfigFile();
+        // 方式二：使用自定义配置
+        // loadWeixinConfigCustom();
+    }
+
+    private static void loadWeixinConfigFile() {
+        // 加载微信配置文件
+        WeixinManager.loadWeixinConfig();
+    }
+
+    private static void loadWeixinConfigCustom() {
         // 微信公众号、小程序配置
         // WxAppConfig appConfig = new WxMpConfig();// 公众号
         WxAppConfig appConfig = new WxMaConfig();// 小程序
@@ -33,23 +60,9 @@ public class WeixinManagerListener implements ServletContextListener {
         payConfig.setMchV3Key("mchv3key");
         payConfig.setPemCertPath("apiclient_cert.pem");
         payConfig.setPemKeyPath("apiclient_key.pem");
-
-        // SDK初始化 - 使用内存作为缓存
-        WeixinManager.initUseMemoryCacheStore();
-        // SDK初始化 - 自定义缓存实现
-        // WeixinManager.init(new MyWxCacheProvider());
-        // WeixinManager.init(new WxCacheProvider() {
-        //     @Override
-        //     public String get(String key) {
-        //         return (String) redisTemplate.opsForValue().get(key);
-        //     }
-        //     ...
-        // });
-
         // 缓存配置
         WeixinManager.addAppConfig(appConfig);
         WeixinManager.addPayConfig(payConfig);
-
     }
 
     @Override
