@@ -21,47 +21,47 @@ weixin-popular 已支持的微信平台
   <version>2.8.19</version>
 </dependency>
 ```
-* [升级注意事项](https://github.com/boycai/weixin-popular-skd/wiki/jar_update)
+* [升级注意事项](https://github.com/boycai/weixin-popular-sdk/wiki/jar_update)
 
 ## API 列表
-* [TokenAPI](https://github.com/boycai/weixin-popular-skd/wiki/TokenAPI) access_token 获取
-* [MediaAPI](https://github.com/boycai/weixin-popular-skd/wiki/MediaAPI) 多媒体上传下载(临时素材)
-* [MaterialAPI](https://github.com/boycai/weixin-popular-skd/wiki/MaterialAPI) 永久素材
-* [MenuAPI](https://github.com/boycai/weixin-popular-skd/wiki/MenuAPI) 菜单、个性化菜单
-* [MessageAPI](https://github.com/boycai/weixin-popular-skd/wiki/MessageAPI) 信息发送（客服消息、群发消息、模板消息）
-* [PayMchAPI](https://github.com/boycai/weixin-popular-skd/wiki/PayMchAPI) 支付订单、红包、企业付款、代扣费(商户平台版)
-* [QrcodeAPI](https://github.com/boycai/weixin-popular-skd/wiki/QrcodeAPI) 二维码
-* [SnsAPI](https://github.com/boycai/weixin-popular-skd/wiki/SnsAPI) 网签授权
-* [UserAPI](https://github.com/boycai/weixin-popular-skd/wiki/UserAPI) 用户管理、分组、标签、黑名单
-* [ShorturlAPI](https://github.com/boycai/weixin-popular-skd/wiki/ShorturlAPI) 长链接转短链接
-* [TicketAPI](https://github.com/boycai/weixin-popular-skd/wiki/TicketAPI) JSAPI ticket
-* [ComponentAPI](https://github.com/boycai/weixin-popular-skd/wiki/ComponentAPI) 第三方平台开发
-* [CallbackipAPI](https://github.com/boycai/weixin-popular-skd/wiki/CallbackipAPI) 获取微信服务器IP地址
-* [ClearQuotaAPI](https://github.com/boycai/weixin-popular-skd/wiki/ClearQuotaAPI) 接口调用频次清零
-* [PoiAPI](https://github.com/boycai/weixin-popular-skd/wiki/PoiAPI) 微信门店 @Moyq5 (贡献)
-* [CardAPI](https://github.com/boycai/weixin-popular-skd/wiki/CardAPI) 微信卡券 @Moyq5 (贡献)
-* [ShakearoundAPI](https://github.com/boycai/weixin-popular-skd/wiki/ShakearoundAPI) 微信摇一摇周边 @Moyq5 (贡献)
-* [DatacubeAPI](https://github.com/boycai/weixin-popular-skd/wiki/DataCubeAPI) 数据统计 @Moyq5 (贡献)
-* [CustomserviceAPI](https://github.com/boycai/weixin-popular-skd/wiki/CustomserviceAPI) 客服功能  @ConciseA (贡献)
-* [WxaAPI](https://github.com/boycai/weixin-popular-skd/wiki/WxaAPI) 微信小程序
-* [WxopenAPI](https://github.com/boycai/weixin-popular-skd/wiki/WxopenAPI) 微信小程序
-* [CommentAPI](https://github.com/boycai/weixin-popular-skd/wiki/CommentAPI) 文章评论留言
-* [OpenAPI](https://github.com/boycai/weixin-popular-skd/wiki/OpenAPI) 微信开放平台帐号管理
+* [TokenAPI](https://github.com/boycai/weixin-popular-sdk/wiki/TokenAPI) access_token 获取
+* [MediaAPI](https://github.com/boycai/weixin-popular-sdk/wiki/MediaAPI) 多媒体上传下载(临时素材)
+* [MaterialAPI](https://github.com/boycai/weixin-popular-sdk/wiki/MaterialAPI) 永久素材
+* [MenuAPI](https://github.com/boycai/weixin-popular-sdk/wiki/MenuAPI) 菜单、个性化菜单
+* [MessageAPI](https://github.com/boycai/weixin-popular-sdk/wiki/MessageAPI) 信息发送（客服消息、群发消息、模板消息）
+* [PayMchAPI](https://github.com/boycai/weixin-popular-sdk/wiki/PayMchAPI) 支付订单、红包、企业付款、代扣费(商户平台版)
+* [QrcodeAPI](https://github.com/boycai/weixin-popular-sdk/wiki/QrcodeAPI) 二维码
+* [SnsAPI](https://github.com/boycai/weixin-popular-sdk/wiki/SnsAPI) 网签授权
+* [UserAPI](https://github.com/boycai/weixin-popular-sdk/wiki/UserAPI) 用户管理、分组、标签、黑名单
+* [ShorturlAPI](https://github.com/boycai/weixin-popular-sdk/wiki/ShorturlAPI) 长链接转短链接
+* [TicketAPI](https://github.com/boycai/weixin-popular-sdk/wiki/TicketAPI) JSAPI ticket
+* [ComponentAPI](https://github.com/boycai/weixin-popular-sdk/wiki/ComponentAPI) 第三方平台开发
+* [CallbackipAPI](https://github.com/boycai/weixin-popular-sdk/wiki/CallbackipAPI) 获取微信服务器IP地址
+* [ClearQuotaAPI](https://github.com/boycai/weixin-popular-sdk/wiki/ClearQuotaAPI) 接口调用频次清零
+* [PoiAPI](https://github.com/boycai/weixin-popular-sdk/wiki/PoiAPI) 微信门店 @Moyq5 (贡献)
+* [CardAPI](https://github.com/boycai/weixin-popular-sdk/wiki/CardAPI) 微信卡券 @Moyq5 (贡献)
+* [ShakearoundAPI](https://github.com/boycai/weixin-popular-sdk/wiki/ShakearoundAPI) 微信摇一摇周边 @Moyq5 (贡献)
+* [DatacubeAPI](https://github.com/boycai/weixin-popular-sdk/wiki/DataCubeAPI) 数据统计 @Moyq5 (贡献)
+* [CustomserviceAPI](https://github.com/boycai/weixin-popular-sdk/wiki/CustomserviceAPI) 客服功能  @ConciseA (贡献)
+* [WxaAPI](https://github.com/boycai/weixin-popular-sdk/wiki/WxaAPI) 微信小程序
+* [WxopenAPI](https://github.com/boycai/weixin-popular-sdk/wiki/WxopenAPI) 微信小程序
+* [CommentAPI](https://github.com/boycai/weixin-popular-sdk/wiki/CommentAPI) 文章评论留言
+* [OpenAPI](https://github.com/boycai/weixin-popular-sdk/wiki/OpenAPI) 微信开放平台帐号管理
 
 ### 待开发API
-* [BizwifiAPI](https://github.com/boycai/weixin-popular-skd/wiki/BizwifiAPI) 微信连Wi-Fi
-* [MerchantAPI](https://github.com/boycai/weixin-popular-skd/wiki/MerchantAPI) 微信小店
-* [ScanAPI](https://github.com/boycai/weixin-popular-skd/wiki/ScanAPI) 微信扫一扫
-* [SemanticAPI](https://github.com/boycai/weixin-popular-skd/wiki/SemanticAPI) 微信智能
-* [DeviceAPI](https://github.com/boycai/weixin-popular-skd/wiki/DeviceAPI) 设备功能
+* [BizwifiAPI](https://github.com/boycai/weixin-popular-sdk/wiki/BizwifiAPI) 微信连Wi-Fi
+* [MerchantAPI](https://github.com/boycai/weixin-popular-sdk/wiki/MerchantAPI) 微信小店
+* [ScanAPI](https://github.com/boycai/weixin-popular-sdk/wiki/ScanAPI) 微信扫一扫
+* [SemanticAPI](https://github.com/boycai/weixin-popular-sdk/wiki/SemanticAPI) 微信智能
+* [DeviceAPI](https://github.com/boycai/weixin-popular-sdk/wiki/DeviceAPI) 设备功能
 
 ## API调用模式
-* [调用模式](https://github.com/boycai/weixin-popular-skd/wiki/API调用模式)
+* [调用模式](https://github.com/boycai/weixin-popular-sdk/wiki/API调用模式)
 
 ## EMOJI 表情
-* :four_leaf_clover: [API 使用](https://github.com/boycai/weixin-popular-skd/wiki/emoji_api)
-* :palm_tree: [页面 使用](https://github.com/boycai/weixin-popular-skd/wiki/emoji_web)
-* :tiger: [EmojiUtil](https://github.com/boycai/weixin-popular-skd/wiki/emoji_tool)
+* :four_leaf_clover: [API 使用](https://github.com/boycai/weixin-popular-sdk/wiki/emoji_api)
+* :palm_tree: [页面 使用](https://github.com/boycai/weixin-popular-sdk/wiki/emoji_web)
+* :tiger: [EmojiUtil](https://github.com/boycai/weixin-popular-sdk/wiki/emoji_tool)
 
 ## 日志记录
 * 2.7.0+ 版本后增加日志记录
@@ -76,18 +76,17 @@ weixin-popular 已支持的微信平台
 * WxaUtil		     小程序用户信息解密、校验
 
 ## example
-* [消息事件接收](https://github.com/boycai/weixin-popular-skd/wiki/消息事件接收)
-* [消息事件接收(加密)](https://github.com/boycai/weixin-popular-skd/wiki/消息事件接收(加密))
-* [微信支付](https://github.com/boycai/weixin-popular-skd/wiki/微信支付MCH)
-* [微信退款](https://github.com/boycai/weixin-popular-skd/wiki/微信退款MCH)
+* [消息事件接收](https://github.com/boycai/weixin-popular-sdk/wiki/消息事件接收)
+* [消息事件接收(加密)](https://github.com/boycai/weixin-popular-sdk/wiki/消息事件接收(加密))
+* [微信支付](https://github.com/boycai/weixin-popular-sdk/wiki/微信支付MCH)
+* [微信退款](https://github.com/boycai/weixin-popular-sdk/wiki/微信退款MCH)
 
 ## support
-* [TokenManager token 自动刷新](https://github.com/boycai/weixin-popular-skd/wiki/TokenManager-token-自动刷新)
-* [TicketManager ticket 自动刷新](https://github.com/boycai/weixin-popular-skd/wiki/TicketManager-ticket-自动刷新)
-* [设置API HttpClient 请求池大小](https://github.com/boycai/weixin-popular-skd/wiki/设置API%20HttpClient%20请求池大小)
-* [设置API HttpClient 超时及异常重试](https://github.com/boycai/weixin-popular-skd/wiki/超时及异常重试)
-* [设置API MCH KeyStore](https://github.com/boycai/weixin-popular-skd/wiki/设置API%20MCH%20KeyStore)
-* [排除重复的异步通知](https://github.com/boycai/weixin-popular-skd/wiki/排除重复的异步通知)
+* [WeixinManager token & ticket 自动刷新](https://github.com/boycai/weixin-popular-sdk/wiki/WeixinManager-token-自动刷新)
+* [设置API HttpClient 请求池大小](https://github.com/boycai/weixin-popular-sdk/wiki/设置API%20HttpClient%20请求池大小)
+* [设置API HttpClient 超时及异常重试](https://github.com/boycai/weixin-popular-sdk/wiki/超时及异常重试)
+* [设置API MCH KeyStore](https://github.com/boycai/weixin-popular-sdk/wiki/设置API%20MCH%20KeyStore)
+* [排除重复的异步通知](https://github.com/boycai/weixin-popular-sdk/wiki/排除重复的异步通知)
 
 ## 参考资料
 * [微信公众平台开发者文档](http://mp.weixin.qq.com/wiki/index.php)
