@@ -2,12 +2,12 @@
 
 ```java
 //调用一次即可
-package io.github.boycai.weixin.popular.example;
+package weixin.popular.example;
 
-import io.github.boycai.weixin.popular.support.WeixinManager;
-import io.github.boycai.weixin.popular.support.config.WxAppConfig;
-import io.github.boycai.weixin.popular.support.config.WxMaConfig;
-import io.github.boycai.weixin.popular.support.config.WxPayConfig;
+import weixin.popular.support.WeixinManager;
+import weixin.popular.support.config.WxAppConfig;
+import weixin.popular.support.config.WxMaConfig;
+import weixin.popular.support.config.WxPayConfig;
 
 import javax.servlet.ServletContextEvent;
 import javax.servlet.ServletContextListener;
@@ -31,7 +31,7 @@ public class WeixinManagerListener implements ServletContextListener {
         // });
 
         // 加载微信配置文件
-        // 方式一：使用配置文件 [classpath:weixin-config.yml or classpath:config/weixin-config.yml]
+        // 方式一：使用配置文件 [classpath:weixin-config.yaml or classpath:config/weixin-config.yaml]
         loadWeixinConfigFile();
         // 方式二：使用自定义配置
         // loadWeixinConfigCustom();

@@ -21,7 +21,7 @@
 
 ## 退款回调通知
 ```java
-package io.github.boycai.weixin.popular.example;
+package weixin.popular.example;
 
 import java.io.IOException;
 import java.nio.charset.Charset;
@@ -31,14 +31,14 @@ import javax.servlet.http.HttpServlet;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 
-import io.github.boycai.weixin.popular.bean.paymch.MchBaseResult;
-import io.github.boycai.weixin.popular.bean.paymch.RefundNotifyReqInfo;
-import io.github.boycai.weixin.popular.bean.paymch.SecapiPayRefundNotify;
-import io.github.boycai.weixin.popular.support.ExpireKey;
-import io.github.boycai.weixin.popular.support.expirekey.DefaultExpireKey;
-import io.github.boycai.weixin.popular.util.PayUtil;
-import io.github.boycai.weixin.popular.util.StreamUtils;
-import io.github.boycai.weixin.popular.util.XMLConverUtil;
+import weixin.popular.bean.paymch.MchBaseResult;
+import weixin.popular.bean.paymch.RefundNotifyReqInfo;
+import weixin.popular.bean.paymch.SecapiPayRefundNotify;
+import weixin.popular.support.ExpireKey;
+import weixin.popular.support.expirekey.DefaultExpireKey;
+import weixin.popular.util.PayUtil;
+import weixin.popular.util.StreamUtils;
+import weixin.popular.util.XMLConverUtil;
 
 /**
  * 退款回调通知
